@@ -1,7 +1,15 @@
 [ ] Home Page
+    [ ] test
+[ ] Add IOU Page
 
-[ ] Add Payment Page
+[ ] Make IOU Page
 
-[ ] 
+[ ] Profile Page
 
-[ ] 
+[ ] Menu
+
+[ ] Settings Page
+
+[ ] Payment Page
+
+[ ] Any other pages..?
